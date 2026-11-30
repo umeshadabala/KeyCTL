@@ -227,3 +227,12 @@ cd ui && npm run test && npm run build
 - `pqcrypto==0.4.0` requires Python 3.12 (verified in `python:3.12-slim` Docker).
 - `NodeCluster` and `OrderedChannel` are in-process simulations.
 - Future work: PostgreSQL adapter, SSE push stream for `dynamic_alerts`, and encrypted-at-rest SQLite/JSON storage.
+
+## Contributors
+
+This project was developed during a hackathon through the collaborative efforts of the following contributors.
+
+| Contribution | GitHub Profile |
+|:---|:---|
+| UI / Frontend Development | [roshvik-bit](https://github.com/roshvik-bit) |
+| Backend Development | [umeshadabala](https://github.com/umeshadabala) |
